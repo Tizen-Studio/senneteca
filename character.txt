@@ -1,0 +1,3 @@
+name=Senne Teca(CV)
+image=icon.bmp
+sample=a.wav
